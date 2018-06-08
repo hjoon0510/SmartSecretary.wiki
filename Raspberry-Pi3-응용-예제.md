@@ -1,6 +1,4 @@
 
-# Raspberry Pi3 응용 예제 
-
 ### 임베디드 디바이스 제품 만들기
 * Raspberry Pi AP mode 설정 (라즈베리파이를 무선 공유기 처럼 사용하기)
 * CCTV 개발하기
