@@ -25,7 +25,7 @@
 * 게임 스테이션 http://www.instructables.com/id/Coffee-Table-Pi/
 * Kodi Edition https://kodi.tv/article/official-kodi-edition-raspberry-pi-case
 
-## 음성 인식 제품 만들기
+### 음성 인식 제품 만들기
 * OpenCL implementation running on the VideoCore IV GPU of the Raspberry Pi models https://github.com/doe300/VC4CL
 * 음성 인식 (arecord/aplay, h/w: 3.5mm 오디오 잭 스피커와 USB 마이크) http://makeshare.org/bbs/board.php?bo_table=raspberrypi&wr_id=103 
 
